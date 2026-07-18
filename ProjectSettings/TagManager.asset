@@ -8,13 +8,13 @@ TagManager:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - Walkable
+  - 
   - Water
   - UI
-  - Obstacle
-  - 
-  - 
-  - 
+  - Level0
+  - Level1
+  - Level2
+  - Level3
   - 
   - 
   - 
@@ -40,6 +40,12 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Floor
+    uniqueID: 2578747901
+    locked: 0
+  - name: World
+    uniqueID: 744711713
     locked: 0
   m_RenderingLayers:
   - Default

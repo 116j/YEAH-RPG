@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 860e0a96e4d473f4eb97f09b4f1e4296, type: 3}
+  m_Name: TransitionHalfFrontRightSecond
+  m_EditorClassIdentifier: Assembly-CSharp::TileData
+  tiles:
+  - {fileID: 11400000, guid: c597306af9a1ee3468c8599cefa0078c, type: 2}
+  - {fileID: 11400000, guid: 33bbd3ac7e5783e46ae8fd7a6945ebce, type: 2}
+  isBlocked: 0
+  height: 1
+  centerHeight: 0.3
+  isTransition: 1
+  transitionDirection: 3
+  IsAscending: 1

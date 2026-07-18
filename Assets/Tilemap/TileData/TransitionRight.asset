@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 860e0a96e4d473f4eb97f09b4f1e4296, type: 3}
+  m_Name: TransitionRight
+  m_EditorClassIdentifier: Assembly-CSharp::TileData
+  tiles:
+  - {fileID: 11400000, guid: 28f62639440e561438380457b1ece7d0, type: 2}
+  - {fileID: 11400000, guid: f564250deaa054449a00862ee539a4f1, type: 2}
+  - {fileID: 11400000, guid: 1beb3745822bb154983546435f93c920, type: 2}
+  - {fileID: 11400000, guid: 1a82ee1e443f53f41b776fe18b87ce35, type: 2}
+  isBlocked: 0
+  height: 1
+  centerHeight: 0.27
+  isTransition: 1
+  transitionDirection: 2
+  IsAscending: 1
