@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb37bea3a92cc8e4a81641f657ff0e79, type: 3}
+  m_Name: FoulBreath
+  m_EditorClassIdentifier: Assembly-CSharp::FoulBreathTrait
+  traitName: Foul Breath
+  traitInfo: "Your mouth emits a very foul and unpleasant odor when you speak too
+    close to someone. -2 to any reaction rolls against IQ if you\u2019re 2 tiles
+    or less apart from the NPC you\u2019re interacting with."
+  bonusAttribute: 0
+  bonus: 0
+  malusAttribute: 0
+  malus: 0

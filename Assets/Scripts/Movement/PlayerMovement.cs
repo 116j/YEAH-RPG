@@ -1,100 +1,151 @@
-﻿using Cysharp.Threading.Tasks;
-using System.Collections.Generic;
-using System.Threading;
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.Tilemaps;
 
 
-public class PlayerMovement : MonoBehaviour
+public class PlayerMovement : Movement
 {
-    Pathfinding _pathfinding;
+    public static PlayerMovement Instance { get; private set; }
 
-    readonly float _walkSpeed = 3f;
     readonly float _runSpeed = 5f;
 
-    bool _canMove = true;
-    bool _isMoving;
-    float _currentSpeed;
-    CancellationTokenSource _transitionCancel;
+    Vector3 _spawnPoint = new Vector3(0.165999994f, -3.69499993f, 0);
 
-    Vector3Int _currentCell;
-    Vector3 _targetPos;
-    int _currentLevelNum;
-
-
-    void Start()
+    private void Awake()
     {
-        _pathfinding = new Pathfinding();
-        _currentCell = TilemapNavigation.Instance.GetCellUnderPosition(transform.position, ref _currentLevelNum);
+        if (Instance == null)
+        {
+            Instance = this;
+        }
     }
 
-    void Update()
+    protected override void Start()
     {
-        if (_canMove && PlayerInput.Instance.Click)
-        {
-            Vector2 mousePos = Camera.main.ScreenToWorldPoint(PlayerInput.Instance.MousePosition);
+        transform.position = _spawnPoint;
+        base.Start();
+        _character = GetComponent<PlayerCharacter>();
+    }
 
-            if (TilemapNavigation.Instance.GetCellPosition(mousePos, out Tilemap tilemap, out int levelNum, out Vector3Int cellPos))
+    protected override void Update()
+    {
+        base.Update();
+
+        if (PlayerInput.Instance.CancelAction)
+        {
+            if (PlayerCharacter.Instance.SkillSelected)
             {
-                _transitionCancel?.Cancel();
-                _transitionCancel?.Dispose();
-                _transitionCancel = new CancellationTokenSource();
-                _targetPos = mousePos;
-                MoveToTargetTile(cellPos, levelNum, _transitionCancel.Token).Forget();
-                _currentSpeed = _walkSpeed;
-                Debug.Log(cellPos);
-                Debug.Log(tilemap);
+                PopUpWindow.Instance.CloseMessage();
+                PlayerCharacter.Instance.SkillSelected = false;
             }
         }
-
-        if (PlayerInput.Instance.DoubleClick)
+        if (BattleManager.Instance.GetCurrentState() == BattleState.Exploration)
         {
-            _currentSpeed = _runSpeed;
+            if (_canMove && PlayerInput.Instance.Click)
+            {
+                Vector2 mousePos = Camera.main.ScreenToWorldPoint(PlayerInput.Instance.MousePosition);
+                GameObject enemy = MapNavigation.Instance.GetEnemy(mousePos);
+                if (enemy != null)
+                {
+                    MoveToEnemy(enemy);
+
+                }
+                else if (MapNavigation.Instance.GetCellPosition(mousePos, out Tilemap tilemap, out int levelNum, out Vector3Int cellPos))
+                {
+                    StopMovement();
+                    enemy = MapNavigation.Instance.GetEnemyOnCell(cellPos, levelNum);
+                    if (enemy != null)
+                    {
+                        MoveToEnemy(enemy);
+                    }
+                    else if (!PlayerCharacter.Instance.SkillSelected)
+                    {
+                        MoveToTargetTile(mousePos, cellPos, levelNum, _movementCancel.Token, true).Forget();
+                    }
+                }
+                _currentSpeed = _walkSpeed;
+            }
+
+            if (PlayerInput.Instance.DoubleClick)
+            {
+                _currentSpeed = _runSpeed;
+            }
+        }
+        else if (_character.IsAlive && BattleManager.Instance.GetCurrentState() == BattleState.WaitingPlayerActions)
+        {
+            if (_canMove && _character.CanMove && !_isMoving && PlayerInput.Instance.Click)
+            {
+                Vector2 mousePos = Camera.main.ScreenToWorldPoint(PlayerInput.Instance.MousePosition);
+                _currentSpeed = _walkSpeed;
+
+                GameObject enemy = MapNavigation.Instance.GetEnemy(mousePos);
+                if (enemy != null && PlayerCharacter.Instance.CanGetToTarget(mousePos))
+                {
+                    MoveToEnemy(enemy);
+                }
+                else if (MapNavigation.Instance.GetCellPosition(mousePos, out Tilemap tilemap, out int levelNum, out Vector3Int cellPos) && PlayerCharacter.Instance.CanGetToCell(mousePos))
+                {
+                    StopMovement();
+                    enemy = MapNavigation.Instance.GetEnemyOnCell(cellPos, levelNum);
+                    if (enemy != null && PlayerCharacter.Instance.CanGetToTarget(mousePos))
+                    {
+                        MoveToEnemy(enemy);
+                    }
+                    else if (!PlayerCharacter.Instance.SkillSelected)
+                    {
+                        MoveToTargetTile(mousePos, cellPos, levelNum, _movementCancel.Token, true).Forget();
+                    }
+                }
+            }
         }
     }
 
-    async UniTaskVoid MoveToTargetTile(Vector3Int tilePos, int levelNum, CancellationToken token)
+    async void MoveToEnemy(GameObject enemy)
     {
-        await UniTask.WaitUntil(() => !_isMoving);
-        CellHighlight.Instance.SetHover(true);
-
-        List<PathNode> path = _pathfinding.FindPath(_currentCell, _currentLevelNum, tilePos, levelNum);
-        if (path == null || path.Count == 0)
+        if (PlayerCharacter.Instance.SkillSelected)
         {
-            Debug.Log("No path found");
-            CellHighlight.Instance.SetHover(false);
+            PopUpWindow.Instance.CloseMessage();
+        }
+        StopMovement();
+        int levelNum = 0;
+        Vector3Int targetCell = GetTargetCell(enemy.transform.position, ref levelNum);
+        int cellsToEnemy = GetCellsCountToCell(targetCell, levelNum);
+        bool battleStarted = BattleManager.Instance.GetCurrentState() != BattleState.Exploration;
+        await MoveToTargetTileAsync(enemy.transform.position, targetCell, levelNum, _movementCancel.Token, true);
+        MapHighlight.Instance.SetHover(enemy.transform.position, false);
+        int newCellsToEnemy = GetCellsCountToCell(targetCell, levelNum);
+        if (newCellsToEnemy != 0)
+        {
+            if (newCellsToEnemy > 0 && battleStarted)
+                _character.BattleMove(cellsToEnemy - newCellsToEnemy);
             return;
         }
-        _isMoving = true;
-        foreach (var node in path)
+        if (cellsToEnemy > 0 && battleStarted)
         {
-            if (token.IsCancellationRequested)
+            _character.BattleMove(cellsToEnemy);
+        }
+
+        if (BattleManager.Instance.GetCurrentState() == BattleState.Exploration && !PlayerCharacter.Instance.SkillSelected)
+        {
+            PlayerCharacter.Instance.Target = enemy.GetComponent<EnemyCharacter>();
+            if (!PlayerCharacter.Instance.Target.IsAlive)
             {
-                _isMoving = false;
-                CellHighlight.Instance.SetHover(false);
+                PopUpWindow.Instance.PopUpMessage("Leave him alone, he's already dead", 3f);
+                PlayerCharacter.Instance.Target = null;
                 return;
             }
-
-            await MoveToPosition(node.worldPosition - Vector3Int.forward * node.levelNum);
-            _currentCell = node.tilePos;
-            _currentLevelNum = node.levelNum;
+            PlayerCharacter.Instance.Target.Interact();
+            PlayerCharacter.Instance.CanInteract = false;
+            PlayerCharacter.Instance.Target = null;
         }
-        CellHighlight.Instance.SetHover(false);
-        _isMoving = false;
-    }
-
-    async UniTask MoveToPosition(Vector3 targetPos)
-    {
-        while (Vector3.Distance(transform.position, targetPos) > 0.01f)
+        else if (PlayerCharacter.Instance.SkillSelected)
         {
-            transform.position = Vector3.MoveTowards(
-                transform.position,
-                targetPos,
-                _currentSpeed * Time.deltaTime);
-
-            await UniTask.Yield();
+            PlayerCharacter.Instance.CanInteract = true;
+            PlayerCharacter.Instance.Target = enemy.GetComponent<EnemyCharacter>();
+            if (!PlayerCharacter.Instance.Target.IsAlive)
+            {
+                PopUpWindow.Instance.PopUpMessage("Leave him alone, he's already dead", 3f);
+                PlayerCharacter.Instance.Target = null;
+                PlayerCharacter.Instance.CanInteract = false;
+            }
         }
-
-        transform.position = targetPos;
     }
 }

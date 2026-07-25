@@ -1,5 +1,4 @@
 ﻿using System.Collections.Generic;
-using Unity.GraphToolkit.Editor;
 using UnityEngine;
 
 public class Pathfinding
@@ -34,7 +33,7 @@ public class Pathfinding
 
     public List<PathNode> FindPath(Vector3Int start, int startLevel, Vector3Int end, int endLevel)
     {
-        if (_map.GetTileData(end, endLevel)==null || _map.GetTileData(end, endLevel).isBlocked)
+        if (_map.GetTileData(end, endLevel) == null || _map.GetTileData(end, endLevel).isBlocked)
             return null;
 
         _openList.Clear();
@@ -59,7 +58,7 @@ public class Pathfinding
             _openList.Remove(currentNode);
             _closedList.Add(currentNode);
 
-            foreach (var neighbor in GetNeighbors(currentNode))
+            foreach (var neighbor in GetNeighbors(currentNode, endNode))
             {
                 if (_closedList.Contains(neighbor))
                     continue;
@@ -85,51 +84,52 @@ public class Pathfinding
     List<PathNode> CalculatePath(PathNode endNode)
     {
         _pathNodes.Clear();
-        _pathNodes.Add(endNode);
         PathNode currentNode = endNode;
         while (currentNode.prevNode != null)
         {
-            _pathNodes.Add(currentNode.prevNode);
+            _pathNodes.Add(currentNode);
             currentNode = currentNode.prevNode;
         }
         _pathNodes.Reverse();
-        return _pathNodes;
+        return new List<PathNode>(_pathNodes);
     }
 
-    List<PathNode> GetNeighbors(PathNode currentNode)
+    List<PathNode> GetNeighbors(PathNode currentNode, PathNode endNode)
     {
         _neighbors.Clear();
         foreach (var offset in _neighborOffsets)
         {
             Vector3Int neighborPos = currentNode.tilePos + offset;
-            TileData data = _map.GetTileData(neighborPos, currentNode.levelNum);
+            TileData neighborData = _map.GetTileData(neighborPos, currentNode.levelNum);
             PathNode currentNeighbor;
-            if (data != null)
+            if (neighborData != null)
             {
 
                 currentNeighbor = GetOrCreateNode(neighborPos, currentNode.levelNum);
 
-                if (data.isBlocked)
+                if (neighborData.isBlocked||
+                    (endNode.tilePos!=neighborPos&&endNode.levelNum!=currentNode.levelNum&&MapNavigation.Instance.GetEnemyOnCell(neighborPos, currentNode.levelNum)!=null))
                 {
                     _closedList.Add(currentNeighbor);
                 }
                 else if (offset.y != 0 && offset.x != 0)
                 {
-                    TileData yNeighbor = _map.GetTileData(currentNode.tilePos + offset.x * Vector3Int.up, currentNode.levelNum);
-                    TileData xNeighbor = _map.GetTileData(currentNode.tilePos + offset.y * Vector3Int.right, currentNode.levelNum);
 
-                    if (yNeighbor != null && IsBlocked(yNeighbor, offset.x * Vector3Int.up) ||
-                        xNeighbor != null && IsBlocked(xNeighbor, offset.y * Vector3Int.right))
+                    TileData yNextLvlNeighbor = _map.GetTileData(currentNode.tilePos + offset.y * Vector3Int.up, currentNode.levelNum + 1);
+                    TileData xNextLvlNeighbor = _map.GetTileData(currentNode.tilePos + offset.x * Vector3Int.right, currentNode.levelNum + 1);
+
+                    if (yNextLvlNeighbor != null && IsBlocked(yNextLvlNeighbor, offset.y * Vector3Int.up) ||
+                        xNextLvlNeighbor != null && IsBlocked(xNextLvlNeighbor, offset.x * Vector3Int.right))
                     {
                         continue;
                     }
                 }
-                else if (IsBlocked(data, offset))
+                else if (IsBlocked(neighborData, offset))
                     continue;
 
-                if (data.isTransition)
+                if (neighborData.isTransition)
                 {
-                    int targetLevel = currentNode.levelNum + (data.IsAscending ? 1 : -1);
+                    int targetLevel = currentNode.levelNum + (neighborData.IsAscending ? 1 : -1);
                     PathNode anotherLvlTransition = GetOrCreateNode(neighborPos, currentNode.levelNum);
                     if (_closedList.Contains(anotherLvlTransition))
                     {

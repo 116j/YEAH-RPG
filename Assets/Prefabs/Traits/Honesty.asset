@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e98ffd1ecb05cdb4e8a22048401e71b6, type: 3}
+  m_Name: Honesty
+  m_EditorClassIdentifier: Assembly-CSharp::HonestyTrait
+  traitName: Honesty
+  traitInfo: "You can\u2019t tell a lie. Every Charisma action made in Battle Mode
+    has a -4 malus against your IQ."
+  bonusAttribute: 0
+  bonus: 0
+  malusAttribute: 0
+  malus: 0

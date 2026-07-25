@@ -15,14 +15,8 @@ MonoBehaviour:
   tiles:
   - {fileID: 11400000, guid: 4d03f652173d0c041b7a4f606a5bcc44, type: 2}
   - {fileID: 11400000, guid: 070281bc8c87fda4e91be2674b2c455e, type: 2}
-  - {fileID: 11400000, guid: 2766709b6c65993438b24b28b6abca1c, type: 2}
-  - {fileID: 11400000, guid: d08cc97b5b535504d91cd2fa8bd0b6ba, type: 2}
   - {fileID: 11400000, guid: 78315a4f07a94ff43b34a9f8d29e4917, type: 2}
   - {fileID: 11400000, guid: 6687d78be2cfc0f4faa5de04a81b0074, type: 2}
-  - {fileID: 11400000, guid: 79d265b5059c9af49b335cb5b1b84deb, type: 2}
-  - {fileID: 11400000, guid: 7ee6035eb087a1b4891193e8b44ae2ab, type: 2}
-  - {fileID: 11400000, guid: c5cae976182aecd4b8cd619ec95ce16a, type: 2}
-  - {fileID: 11400000, guid: a46f7b696df3190419917ea5e5ee824c, type: 2}
   - {fileID: 11400000, guid: f46f3f6786c05e74ba75a6dcb124229b, type: 2}
   - {fileID: 11400000, guid: 1751b0bf4ed524e4dbe5cffbb11ecefe, type: 2}
   isBlocked: 0

@@ -1,0 +1,218 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4734779313546999667
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Size.x
+      value: 0.1848033
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Size.y
+      value: 0.2044468
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.008184731
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.10640097
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.x
+      value: 0.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.y
+      value: 0.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 0.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 0.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.adaptiveTilingThreshold
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _health
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _strengh
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _dexterity
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _hitPoints
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _actionPoints
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _intelligence
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _characterName
+      value: The Hostage
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _skills.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_skills.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: d8c61dc1c9420324da61ae26c8f4364c, type: 2}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_skills.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: d4f04b6ccc3a52e41b517909791120b2, type: 2}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.39843
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.2623
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3560555052364988871, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: 558f899ec7d965544a78412da3693984, type: 2}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Size.x
+      value: 0.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Size.y
+      value: 0.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -1367938117943910775, guid: c20e19524e850084b9544b338d4c3cb1, type: 3}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5864713789591084361, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Name
+      value: Hostage Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 8380457956890610965, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _sounds.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8380457956890610965, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_sounds.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 4bd7677c17b6e23468043090727d7c5f, type: 3}
+    - target: {fileID: 8380457956890610965, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_sounds.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: b4d4db042df38574081f7bca2c03ab73, type: 3}
+    - target: {fileID: 8380457956890610965, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_sounds.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 30228ea344494f54dbdc34a2d69180f6, type: 3}
+    - target: {fileID: 8380457956890610965, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_sounds.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 19629490986fc5b4099c9c492e9736bb, type: 3}
+    - target: {fileID: 8380457956890610965, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_sounds.Array.data[4]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 537374d2d715e3748b85a7cac4053f9d, type: 3}
+    m_RemovedComponents:
+    - {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5864713789591084361, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -1031205635555766465}
+  m_SourcePrefab: {fileID: 100100000, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+--- !u!1 &1213428373993253434 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5864713789591084361, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+  m_PrefabInstance: {fileID: 4734779313546999667}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-1031205635555766465
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1213428373993253434}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38387b1ab61a3c6409c97c570ae5cdfe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HostageEnemy
+  _characterName: The Hostage
+  _strengh: 10
+  _dexterity: 10
+  _intelligence: 10
+  _health: 10
+  _hitPoints: 10
+  _actionPoints: 10
+  _skills:
+  - {fileID: 11400000, guid: d8c61dc1c9420324da61ae26c8f4364c, type: 2}
+  - {fileID: 11400000, guid: d4f04b6ccc3a52e41b517909791120b2, type: 2}
+  _traits: []
+  _hostile: 0
+  _attackable: 1
+  _messageOffset: {x: 0, y: 76.11, z: 0}

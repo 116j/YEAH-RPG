@@ -1,0 +1,148 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2678179882375530983
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Size.x
+      value: 0.48517144
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Size.y
+      value: 0.2822137
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.008386314
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.23804116
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.adaptiveTilingThreshold
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.408
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.846
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Size.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Size.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -90896843, guid: 6bdd9267747f06246a93fcca952c3538, type: 3}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5864713789591084361, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Name
+      value: Mysterious Stuff Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5864713789591084361, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5749622611607931095}
+  m_SourcePrefab: {fileID: 100100000, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+--- !u!1 &8379343444903859374 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5864713789591084361, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+  m_PrefabInstance: {fileID: 2678179882375530983}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5749622611607931095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8379343444903859374}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c224fe0879f9b304f8a0d365a4aa81cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MysteriousStuffEnemy
+  _characterName: Mysterious Stuff
+  _strengh: 0
+  _dexterity: 0
+  _intelligence: 0
+  _health: 1
+  _hitPoints: 1
+  _actionPoints: 0
+  _skills: []
+  _traits: []
+  _hostile: 0
+  _attackable: 0
+  _messageOffset: {x: 0, y: 94.21, z: 0}
+  _gatekeeper: {fileID: 0}

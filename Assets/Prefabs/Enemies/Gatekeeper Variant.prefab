@@ -1,0 +1,332 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8111353232643046239
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3559798964264287537}
+  - component: {fileID: 6533507976159058858}
+  - component: {fileID: 7986624248861697966}
+  m_Layer: 0
+  m_Name: GatekeeperTrigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3559798964264287537
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8111353232643046239}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 7145355750338264186}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!60 &6533507976159058858
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8111353232643046239}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 2.973832, y: 1.5664504}
+      - {x: 0.30945355, y: 0.055752784}
+      - {x: -2.5078418, y: -1.7296842}
+      - {x: -2.2416058, y: -1.8259032}
+      - {x: 0.26850593, y: -0.21265125}
+      - {x: 2.7566566, y: 1.2113822}
+      - {x: 3.232525, y: 1.495142}
+  m_UseDelaunayMesh: 1
+--- !u!114 &7986624248861697966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8111353232643046239}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa7e106a6e044b240a3f6122891148b7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GatekeeperTrigger
+--- !u!1001 &8623306900415426929
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Size.x
+      value: 0.26992428
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Size.y
+      value: 0.2666502
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.0016369224
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.14077711
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.x
+      value: 0.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.newSize.y
+      value: 0.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 0.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 0.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 403321168066350447, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SpriteTilingProperty.adaptiveTilingThreshold
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _health
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _strengh
+      value: 16
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _dexterity
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _hitPoints
+      value: 17
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _actionPoints
+      value: 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _intelligence
+      value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _characterName
+      value: The Gatekeeper
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _skills.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_skills.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: d8c61dc1c9420324da61ae26c8f4364c, type: 2}
+    - target: {fileID: 994022533526784025, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_skills.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: e7489dc8943bc0840bfa713b4807f20c, type: 2}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.939
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.606
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3560555052364988871, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: dd589e580eafe7145aca8b86ba8229a6, type: 2}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Size.x
+      value: 0.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Size.y
+      value: 0.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 4959264008041048702, guid: c20e19524e850084b9544b338d4c3cb1, type: 3}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_SortingLayer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4342673286869829516, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5864713789591084361, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: m_Name
+      value: Gatekeeper Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 8380457956890610965, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: _sounds.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8380457956890610965, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_sounds.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 4bd7677c17b6e23468043090727d7c5f, type: 3}
+    - target: {fileID: 8380457956890610965, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_sounds.Array.data[1]'
+      value: 
+      objectReference: {fileID: 8300000, guid: b4d4db042df38574081f7bca2c03ab73, type: 3}
+    - target: {fileID: 8380457956890610965, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_sounds.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: acfc12787d9f32e49a445dfab569326d, type: 3}
+    - target: {fileID: 8380457956890610965, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_sounds.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 19629490986fc5b4099c9c492e9736bb, type: 3}
+    - target: {fileID: 8380457956890610965, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      propertyPath: '_sounds.Array.data[4]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 537374d2d715e3748b85a7cac4053f9d, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3559798964264287537}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5864713789591084361, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4785450550126374391}
+  m_SourcePrefab: {fileID: 100100000, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+--- !u!1 &2796601152840854584 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5864713789591084361, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+  m_PrefabInstance: {fileID: 8623306900415426929}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4785450550126374391
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2796601152840854584}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fdc362bb7dbc4f42a672ce473814abc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GatekeeperEnemy
+  _characterName: The Gatekeeper
+  _strengh: 16
+  _dexterity: 12
+  _intelligence: 14
+  _health: 18
+  _hitPoints: 17
+  _actionPoints: 13
+  _skills:
+  - {fileID: 11400000, guid: d8c61dc1c9420324da61ae26c8f4364c, type: 2}
+  - {fileID: 11400000, guid: 5ad26916d83828d4cb964003a1f8a187, type: 2}
+  - {fileID: 11400000, guid: e7489dc8943bc0840bfa713b4807f20c, type: 2}
+  _traits:
+  - {fileID: 11400000, guid: 222bb57e3edbf3b47ab5db6c41ce33cb, type: 2}
+  - {fileID: 11400000, guid: 59a74173c188ec241961143a20294056, type: 2}
+  _hostile: 0
+  _attackable: 1
+  _messageOffset: {x: 0, y: 83.41, z: 0}
+  _triggerBattle: {fileID: 7986624248861697966}
+--- !u!4 &7145355750338264186 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1478663654568840459, guid: 82dd33eaab073d144b4e5da98f1709b5, type: 3}
+  m_PrefabInstance: {fileID: 8623306900415426929}
+  m_PrefabAsset: {fileID: 0}

@@ -29,16 +29,13 @@ public class NavigationMap : MonoBehaviour
         {
             Instance = this;
         }
-    }
 
-    void Start()
-    {
         GenerateMap();
     }
 
     public void GenerateMap()
     {
-        Tilemap[] tilemaps = GetComponentsInChildren<Tilemap>().OrderBy(t => t.gameObject.layer).ToArray();
+        Tilemap[] tilemaps = FindObjectsByType<Tilemap>().OrderBy(t => t.gameObject.layer).ToArray();
         _mapLevels = new NavigationMapLevel[tilemaps.Length];
 
         for (int i = tilemaps.Length - 1; i >= 0; i--)
@@ -108,7 +105,11 @@ public class NavigationMap : MonoBehaviour
 
     public TileData GetTileData(Vector3Int tilePos, int levelNum)
     {
-        if (_mapLevels[levelNum].HasTileOnPosition(tilePos))
+        if (_mapLevels == null)
+        {
+            GenerateMap();
+        }
+        if (_mapLevels.Length > levelNum && levelNum >= 0 && _mapLevels[levelNum].HasTileOnPosition(tilePos))
         {
             return _mapLevels[levelNum].GetTile(tilePos);
         }

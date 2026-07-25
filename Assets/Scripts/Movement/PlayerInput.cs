@@ -5,6 +5,7 @@ public class PlayerInput : MonoBehaviour
 {
     bool _click;
     bool _doubleClick;
+    bool _cancelAction;
     Vector2 _mousePosition;
 
     public bool Click
@@ -33,7 +34,21 @@ public class PlayerInput : MonoBehaviour
         }
     }
 
+    public bool CancelAction
+    {
+        get
+        {
+            if (_cancelAction)
+            {
+                _cancelAction = false;
+                return !_inputLocked;
+            }
+            return false;
+        }
+    }
+
     public Vector2 MousePosition => _inputLocked ? Vector2.zero : _mousePosition;
+    public bool InputLocked => _inputLocked;
 
     bool _inputLocked = false;
 
@@ -52,6 +67,7 @@ public class PlayerInput : MonoBehaviour
         _inputLocked = enable;
         _click = false;
         _doubleClick = false;
+        _cancelAction = false;
     }
 
     public void OnClick(InputValue inputValue)
@@ -62,6 +78,11 @@ public class PlayerInput : MonoBehaviour
     public void OnDoubleClick(InputValue inputValue)
     {
         _doubleClick = true;
+    }
+
+    public void OnCancelAction(InputValue inputValue)
+    {
+        _cancelAction = true;
     }
 
     public void OnMousePosition(InputValue inputValue)

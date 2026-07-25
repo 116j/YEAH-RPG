@@ -1,0 +1,191 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8824324529532427088
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3300017688730960539, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 22100000, guid: a16c7c2e1d0a2444486da3bc3f33e8de, type: 2}
+    - target: {fileID: 4261509102459495810, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_Size.x
+      value: 0.14324713
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261509102459495810, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_Size.y
+      value: 0.18487978
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261509102459495810, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.00003838539
+      objectReference: {fileID: 0}
+    - target: {fileID: 4261509102459495810, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.098881006
+      objectReference: {fileID: 0}
+    - target: {fileID: 4299737834259040635, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: _sounds.Array.size
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 4299737834259040635, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_sounds.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 30228ea344494f54dbdc34a2d69180f6, type: 3}
+    - target: {fileID: 4299737834259040635, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_sounds.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: c4a6d9016ea013543ba4881782f30ece, type: 3}
+    - target: {fileID: 4299737834259040635, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_sounds.Array.data[4]'
+      value: 
+      objectReference: {fileID: 8300000, guid: eff5cec5a04ce7340ab88a2b5e7d0175, type: 3}
+    - target: {fileID: 4299737834259040635, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_sounds.Array.data[5]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 73227064e4e7cab4eb31edfe2c590240, type: 3}
+    - target: {fileID: 4299737834259040635, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_sounds.Array.data[6]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 223c981df21919c4da3d704ce808211a, type: 3}
+    - target: {fileID: 4299737834259040635, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_sounds.Array.data[7]'
+      value: 
+      objectReference: {fileID: 8300000, guid: c0a5e3761c0074948af33bd7fac74001, type: 3}
+    - target: {fileID: 4299737834259040635, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_sounds.Array.data[8]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 517ff5029225acc4f824268d1a13215f, type: 3}
+    - target: {fileID: 4299737834259040635, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_sounds.Array.data[9]'
+      value: 
+      objectReference: {fileID: 8300000, guid: fa27fe0715868af48a24fef09485c53b, type: 3}
+    - target: {fileID: 4299737834259040635, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_sounds.Array.data[10]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 19629490986fc5b4099c9c492e9736bb, type: 3}
+    - target: {fileID: 4299737834259040635, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_sounds.Array.data[11]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 537374d2d715e3748b85a7cac4053f9d, type: 3}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: _health
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: _strengh
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: _dexterity
+      value: 17
+      objectReference: {fileID: 0}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: _hitPoints
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: _intelligence
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: _characterName
+      value: Todd the Godd
+      objectReference: {fileID: 0}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: _perks.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: _skills.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: _traits.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_skills.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 290f1540be125db44a793b504df88a94, type: 2}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_skills.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: e7489dc8943bc0840bfa713b4807f20c, type: 2}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_skills.Array.data[2]'
+      value: 
+      objectReference: {fileID: 11400000, guid: d4f04b6ccc3a52e41b517909791120b2, type: 2}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_skills.Array.data[3]'
+      value: 
+      objectReference: {fileID: 11400000, guid: f59cee9590174ca4195a702c01b586f6, type: 2}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_traits.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: d1430729bb93a594084620497c7dc7e1, type: 2}
+    - target: {fileID: 5129913756875165771, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: '_traits.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 59a74173c188ec241961143a20294056, type: 2}
+    - target: {fileID: 6565064778105718274, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -5.34
+      objectReference: {fileID: 0}
+    - target: {fileID: 6565064778105718274, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.682
+      objectReference: {fileID: 0}
+    - target: {fileID: 6565064778105718274, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6565064778105718274, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6565064778105718274, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6565064778105718274, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6565064778105718274, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6565064778105718274, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6565064778105718274, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6565064778105718274, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6978849341334924943, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_Name
+      value: ToddtheGodd
+      objectReference: {fileID: 0}
+    - target: {fileID: 6978849341334924943, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 2147483647
+      objectReference: {fileID: 0}
+    - target: {fileID: 8630214732785344542, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 8083076455505748907, guid: c20e19524e850084b9544b338d4c3cb1, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a9fc2f4b94f95294aa09413ee3af5716, type: 3}
