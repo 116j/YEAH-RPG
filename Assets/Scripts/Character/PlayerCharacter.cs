@@ -41,14 +41,18 @@ public class PlayerCharacter : Character
 
     public string GetAPToEnemy(Vector3 mousePos)
     {
-        int levelNum = 0;
-        Vector3Int targetPos = _movement.GetTargetCell(mousePos, ref levelNum);
-        int cellsToEnemy = _movement.GetCellsCountToCell(targetPos, levelNum);
-        if (!_canMove)
+        if (_stunned)
+        {
+            return "You stunned and can't move";
+        }
+        else if(!_canMove)
         {
             return "Can't move this turn";
         }
-        else if (cellsToEnemy > _currentActionPoints * _moveCost)
+        int levelNum = 0;
+        Vector3Int targetPos = _movement.GetTargetCell(mousePos, ref levelNum);
+        int cellsToEnemy = _movement.GetCellsCountToCell(targetPos, levelNum);
+        if (cellsToEnemy > _currentActionPoints * _moveCost)
         {
             return "You don't have enough AP";
         }
@@ -60,12 +64,17 @@ public class PlayerCharacter : Character
 
     public string GetAPToCell(Vector3Int cellPos, int levelNum)
     {
-        int cellsToCell = _movement.GetCellsCountToCell(cellPos, levelNum);
-        if (!_canMove)
+        if (_stunned)
+        {
+            return "You stunned and can't move";
+        }
+        else if (!_canMove)
         {
             return "Can't move this turn";
         }
-        else if (cellsToCell > _currentActionPoints * _moveCost)
+
+        int cellsToCell = _movement.GetCellsCountToCell(cellPos, levelNum);
+        if (cellsToCell > _currentActionPoints * _moveCost)
         {
             return "You don't have enough AP";
         }
@@ -80,12 +89,12 @@ public class PlayerCharacter : Character
         int levelNum = 0;
         Vector3Int targetCell = _movement.GetTargetCell(targetPos, ref levelNum);
         int cellsToTarget = _movement.GetCellsCountToCell(targetCell, levelNum);
-        return _canMove && cellsToTarget >= 0 && cellsToTarget <= _currentActionPoints * _moveCost;
+        return CanMove && cellsToTarget >= 0 && cellsToTarget <= _currentActionPoints * _moveCost;
     }
     public bool CanGetToCell(Vector3 cellPos)
     {
         int cellsToCell = _movement.GetCellsCountToCellPosition(cellPos);
-        return _canMove && cellsToCell >= 0 && cellsToCell <= _currentActionPoints * _moveCost;
+        return CanMove && cellsToCell >= 0 && cellsToCell <= _currentActionPoints * _moveCost;
     }
 
     public async UniTaskVoid SetSkill(CharacterSkill skill)
@@ -126,6 +135,10 @@ public class PlayerCharacter : Character
             {
                 PopUpWindow.Instance.PopUpMessage("You don't have enough AP", 3f);
             }
+        }
+        else if (_stunned)
+        {
+            PopUpWindow.Instance.PopUpMessage("You stunned and can't take any actions", 3f);
         }
     }
 

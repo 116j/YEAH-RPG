@@ -59,6 +59,11 @@ public class PopUpWindow : MonoBehaviour
 
     public void CloseMessage()
     {
+        if (PlayerCharacter.Instance.SkillSelected)
+        {
+            PopUpMessage("Choose a target\r\nPress RMB to cancel", -1);
+            return;
+        }
         _active = false;
         _popUpTimer = 0;
         _window.enabled = false;

@@ -451,17 +451,20 @@ public class Character : MonoBehaviour
 
     RollResult Roll(int attributeValue)
     {
-        int diceRoll = UnityEngine.Random.Range(3, 19);
+        int diceRoll1 = Random.Range(1, 7);
+        int diceRoll2 = Random.Range(1, 7);
+        int diceRoll3 = Random.Range(1, 7);
+        int rollResult = diceRoll1 + diceRoll2 + diceRoll3;
 
-        if (diceRoll > 16)
+        if (rollResult >= 17)
         {
             return RollResult.Fumble;
         }
-        else if (diceRoll > attributeValue)
+        else if (rollResult > attributeValue)
         {
             return RollResult.Failure;
         }
-        else if (diceRoll < 5)
+        else if (rollResult <= 4)
         {
             return RollResult.Critical;
         }
@@ -477,7 +480,7 @@ public class Character : MonoBehaviour
         foreach (var skill in _skills)
         {
             int attributeResult = Mathf.Clamp(GetAttribute(skill.targetAttribute), 0, 18);
-            info += $"{skill.skillName} | Threshold {attributeResult}/18 | {(GetSkillSucessProbability(skill)).ToString("F2")}% Chances\r\n";
+            info += $"{skill.skillName} | Threshold {attributeResult}/18 | {(GetSkillSucessProbability(skill)).ToString("F2")}% Chances\r\n\n";
         }
 
         return info;
